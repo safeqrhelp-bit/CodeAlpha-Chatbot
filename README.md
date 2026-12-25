@@ -56,19 +56,18 @@ An interactive, retrieval-based chatbot specialized in **Cloud Computing** (AWS,
 ## File Structure
 
 ```
-artifacts/
-├── cloud-computing-chatbot.html   # Main chatbot (open this in a browser)
+CodeAlpha-Chatbot/
+├── index.html   # Main chatbot (open this in a browser)
 └── README.md                      # This file
 ```
 
-> You can rename `cloud-computing-chatbot.html` to `index.html` if you want it as the default page of a site or folder.
 
 ---
 
 ## How to Run
 
 ### Option 1 — Open locally
-1. Double-click `cloud-computing-chatbot.html`, or  
+1. Double-click `index.html`, or  
 2. Right-click → Open with → any modern browser (Chrome, Firefox, Edge, Safari).
 
 ### Option 2 — Local server (recommended for testing)
@@ -79,20 +78,9 @@ python -m http.server 8080
 # Node (if you have npx)
 npx serve .
 ```
-Then open `http://localhost:8080/cloud-computing-chatbot.html`.
+Then open `http://localhost:8080/index.html`.
 
-### Option 3 — Embed on a website
 
-**Iframe (simplest):**
-```html
-<iframe
-  src="cloud-computing-chatbot.html"
-  width="100%"
-  height="700"
-  style="border: none; border-radius: 16px; max-width: 920px;"
-  title="Cloud Computing Chatbot">
-</iframe>
-```
 
 **Full-page integration:**  
 Copy the contents of the HTML file into your site’s page, or host the file and link to it from a “Chat with us” / “Cloud Help” button.
@@ -200,7 +188,7 @@ Customize the knowledge base and branding for your organization or course.
 
 ## Quick Start Summary
 
-1. Open `cloud-computing-chatbot.html` in a browser.  
+1. Open `index.html` in a browser.  
 2. Click **Hi** or type a question about cloud computing.  
 3. Embed the same file on your website via iframe or by hosting it as a static page.
 
